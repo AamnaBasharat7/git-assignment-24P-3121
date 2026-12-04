@@ -25,7 +25,7 @@ public class Student{
 
         double avg = average();
 
-        if(avg >= 88){
+        if(avg >= 90){
             return "A";
         }
         else if(avg >= 80){
